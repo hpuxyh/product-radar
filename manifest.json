@@ -1,6 +1,12 @@
 {
-  "generated": "2026-12-25T05:37:49.090Z",
+  "generated": "2026-12-27T05:22:47.552Z",
   "dates": [
+    {
+      "date": "2026-12-27",
+      "reports": [
+        "new-projects"
+      ]
+    },
     {
       "date": "2026-12-25",
       "reports": [
